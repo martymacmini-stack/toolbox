@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 25 so far.
+Tools worth remembering, sorted by the job they do. 26 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -25,6 +25,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | Tool | What it does | Runs on | Cost, licence | Stage |
 |---|---|---|---|---|
 | [21st](https://21st.dev) | Gives React components, themes and screens of real websites that an AI agent can design with<br>_React and Tailwind: for a page without React, ideas only_ | browser | free plan, then paid, not stated | saved |
+| [affectUI](https://github.com/flohoeller/affectui) | React components that show what AI agents do: tool calls, approvals, progress<br>_React 19 only: without React use it for ideas. Agent Tree, Trace Waterfall and Agent Inbox are paid_ | browser | free, some components paid, MIT | saved |
 | [Anime.js](https://github.com/juliangarnier/anime) | Animates web page elements, SVG and canvas from plain JavaScript, with timelines<br>_Version 5 changed the API: examples for versions 3 and 4 may not work_ | browser | free, MIT | saved |
 | [CTA Gallery](https://www.cta.gallery) | Shows call-to-action blocks of real websites | browser | free to browse, for viewing only | saved |
 | [Designeer](https://designeer.xyz) | Collects design references, resources, tools and portfolios in one directory | browser | free to browse, not stated | saved |

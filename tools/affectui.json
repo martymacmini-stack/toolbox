@@ -1,0 +1,16 @@
+{
+  "name": "affectUI",
+  "link": "https://github.com/flohoeller/affectui",
+  "area": "Design & diagrams",
+  "job": "React components that show what AI agents do: tool calls, approvals, progress",
+  "kind": "library",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free, some components paid",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Patterns for screens that show or control AI agents",
+  "saved": "2026-12-29",
+  "note": "React 19 only: without React use it for ideas. Agent Tree, Trace Waterfall and Agent Inbox are paid"
+}
