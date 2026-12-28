@@ -1,0 +1,17 @@
+{
+  "name": "Manim",
+  "link": "https://github.com/ManimCommunity/manim",
+  "area": "Design & diagrams",
+  "job": "Makes precise explainer videos of maths and physics from Python code",
+  "kind": "library",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Explaining a formula or a physical process as a video",
+  "saved": "2026-12-29",
+  "note": "Output is a video, not an interactive page. Needs Python 3.11 or newer"
+}

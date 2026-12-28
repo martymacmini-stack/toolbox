@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 22 so far.
+Tools worth remembering, sorted by the job they do. 23 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -32,6 +32,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [Footer](https://www.footer.design) | Shows footers of real websites | browser | free to browse, for viewing only | saved |
 | [Juice-1](https://tryjuice.ai) | Turns a short text brief into a finished web page or app screen, pictures included<br>_Has an API and MCP; no data policy was found, so made-up content only_ | browser | prepaid credits, closed source | saved |
 | [Magic UI](https://github.com/magicuidesign/magicui) | Gives 150+ animated components and effects for landing pages<br>_React and Tailwind; demos at magicui.design_ | browser | free, MIT | saved |
+| [Manim](https://github.com/ManimCommunity/manim) | Makes precise explainer videos of maths and physics from Python code<br>_Output is a video, not an interactive page. Needs Python 3.11 or newer_ | Mac, PC | free, MIT | saved |
 | [Navbar Gallery](https://www.navbar.gallery) | Shows 600+ navigation bars of real websites, on desktop and phone | browser | free, for viewing only | saved |
 | [React Bits](https://github.com/DavidHDev/react-bits) | Gives animated text, backgrounds and interactive cards for React<br>_React; demos at reactbits.dev_ | browser | free, MIT + Commons Clause | saved |
 | [Refero Styles](https://styles.refero.design) | Turns the look of real websites into DESIGN.md files that an AI can follow | browser | free to browse, not stated | saved |
