@@ -1,0 +1,17 @@
+{
+  "name": "SkillSpector",
+  "link": "https://github.com/NVIDIA/SkillSpector",
+  "area": "AI & agents",
+  "job": "Scans an AI agent skill for malicious code, prompt injection and data leaks, and gives it a 0-100 risk score",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "Apache-2.0",
+  "stage": "saved",
+  "why": "Check a skill before installing or using it",
+  "saved": "2026-12-29",
+  "note": "Needs Python 3.12 or 3.13. Run with --no-llm to keep file contents from going to a model; dependency names still go to OSV.dev"
+}
