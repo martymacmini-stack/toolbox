@@ -1,0 +1,16 @@
+{
+  "name": "Anime.js",
+  "link": "https://github.com/juliangarnier/anime",
+  "area": "Design & diagrams",
+  "job": "Animates web page elements, SVG and canvas from plain JavaScript, with timelines",
+  "kind": "library",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Default choice for motion on a page without React",
+  "saved": "2026-12-29",
+  "note": "Version 5 changed the API: examples for versions 3 and 4 may not work"
+}

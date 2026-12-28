@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 21 so far.
+Tools worth remembering, sorted by the job they do. 22 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -25,6 +25,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | Tool | What it does | Runs on | Cost, licence | Stage |
 |---|---|---|---|---|
 | [21st](https://21st.dev) | Gives React components, themes and screens of real websites that an AI agent can design with<br>_React and Tailwind: for a page without React, ideas only_ | browser | free plan, then paid, not stated | saved |
+| [Anime.js](https://github.com/juliangarnier/anime) | Animates web page elements, SVG and canvas from plain JavaScript, with timelines<br>_Version 5 changed the API: examples for versions 3 and 4 may not work_ | browser | free, MIT | saved |
 | [CTA Gallery](https://www.cta.gallery) | Shows call-to-action blocks of real websites | browser | free to browse, for viewing only | saved |
 | [Designeer](https://designeer.xyz) | Collects design references, resources, tools and portfolios in one directory | browser | free to browse, not stated | saved |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Lets an AI agent draw clean diagrams (54 types) as one HTML and SVG file, in your own colours<br>_Read its code and PRIVACY.md before installing_ | Mac, PC | free, MIT | saved |
