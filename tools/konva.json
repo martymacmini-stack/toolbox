@@ -1,0 +1,15 @@
+{
+  "name": "Konva",
+  "link": "https://github.com/konvajs/konva",
+  "area": "Design & diagrams",
+  "job": "Draws shapes on a web page that can be dragged, resized, clicked and exported",
+  "kind": "library",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Interactive diagrams, floor plans and small editors",
+  "saved": "2026-12-29"
+}
