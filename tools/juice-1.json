@@ -1,0 +1,16 @@
+{
+  "name": "Juice-1",
+  "link": "https://tryjuice.ai",
+  "area": "Design & diagrams",
+  "job": "Turns a short text brief into a finished web page or app screen, pictures included",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "prepaid credits",
+  "licence": "closed source",
+  "stage": "saved",
+  "why": "A second opinion on a design",
+  "saved": "2026-12-28",
+  "note": "Has an API and MCP; no data policy was found, so made-up content only"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Security Audit Skill",
+  "link": "https://github.com/cloudflare/security-audit-skill",
+  "area": "AI & agents",
+  "job": "Leads a coding agent through a security audit in phases, with each finding checked independently",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Security review of own code",
+  "saved": "2026-12-28"
+}

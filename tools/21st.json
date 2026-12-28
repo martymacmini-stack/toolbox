@@ -1,0 +1,16 @@
+{
+  "name": "21st",
+  "link": "https://21st.dev",
+  "area": "Design & diagrams",
+  "job": "Gives React components, themes and screens of real websites that an AI agent can design with",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free plan, then paid",
+  "licence": "not stated",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28",
+  "note": "React and Tailwind: for a page without React, ideas only"
+}

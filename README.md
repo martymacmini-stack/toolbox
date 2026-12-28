@@ -1,0 +1,62 @@
+# Toolbox
+
+Tools worth remembering, sorted by the job they do. 20 so far.
+
+Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
+
+_This page is generated from [`tools/`](tools): edit a file there, not this page._
+
+## 3D & mechanics
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [Joint Maker](https://github.com/RawMechatronicsOrg/generative-design-lab/tree/main/joint-maker) | Designs a strong 3D-printed joint between two beams, and picks how to lay it on the printer so that the layers hold<br>_Browser version: rawmechatronics.com/tools/joint-maker; the desktop version was made on Windows_ | browser, PC | free, MIT | saved |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Models exact 3D parts such as enclosures and mounts, by hand or by an AI through MCP<br>_Its geometry kernel is called solidcore; guide: flaviocopes.com/solidcraft_ | Mac, PC, browser | free, Apache-2.0 | saved |
+
+## Electronics
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [Cuprio](https://cuprio.dev) | Turns a description into a circuit board: schematic, parts in stock, routing, checks and factory files<br>_Claude can drive it through its MCP server; designs are stored on their servers_ | browser, Mac, PC | first board free, then paid, closed source | saved |
+| [USB Cable Tester](https://alvarop.com/2023/07/usb-cable-tester/) | A small board that shows which lines of a USB cable are connected, and finds charge-only cables<br>_Files: github.com/alvarop/usb_c_cable_tester; some known issues remain in v2.1_ | own hardware | cost of making the board, open hardware, licence not stated | saved |
+
+## Design & diagrams
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [21st](https://21st.dev) | Gives React components, themes and screens of real websites that an AI agent can design with<br>_React and Tailwind: for a page without React, ideas only_ | browser | free plan, then paid, not stated | saved |
+| [CTA Gallery](https://www.cta.gallery) | Shows call-to-action blocks of real websites | browser | free to browse, for viewing only | saved |
+| [Designeer](https://designeer.xyz) | Collects design references, resources, tools and portfolios in one directory | browser | free to browse, not stated | saved |
+| [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Lets an AI agent draw clean diagrams (54 types) as one HTML and SVG file, in your own colours<br>_Read its code and PRIVACY.md before installing_ | Mac, PC | free, MIT | saved |
+| [Footer](https://www.footer.design) | Shows footers of real websites | browser | free to browse, for viewing only | saved |
+| [Juice-1](https://tryjuice.ai) | Turns a short text brief into a finished web page or app screen, pictures included<br>_Has an API and MCP; no data policy was found, so made-up content only_ | browser | prepaid credits, closed source | saved |
+| [Magic UI](https://github.com/magicuidesign/magicui) | Gives 150+ animated components and effects for landing pages<br>_React and Tailwind; demos at magicui.design_ | browser | free, MIT | saved |
+| [Navbar Gallery](https://www.navbar.gallery) | Shows 600+ navigation bars of real websites, on desktop and phone | browser | free, for viewing only | saved |
+| [React Bits](https://github.com/DavidHDev/react-bits) | Gives animated text, backgrounds and interactive cards for React<br>_React; demos at reactbits.dev_ | browser | free, MIT + Commons Clause | saved |
+| [Refero Styles](https://styles.refero.design) | Turns the look of real websites into DESIGN.md files that an AI can follow | browser | free to browse, not stated | saved |
+| [Scroll Shaders](https://scrollshaders.com) | Gives looping animated backgrounds (mesh, grain, glass, liquid metal) as code or video | browser | previews free, code paid, own licence | saved |
+| [Scrolltide](https://www.scrolltide.co) | Gives animated React components, page sections and templates as prompts to paste into an AI | browser | some free, full library by subscription, closed source | saved |
+| [Uiverse](https://uiverse.io) | Gives ready buttons, toggles, loaders and cards in plain HTML and CSS<br>_Source: github.com/uiverse-io/galaxy_ | browser | free, MIT | saved |
+
+## AI & agents
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Leads a coding agent through a security audit in phases, with each finding checked independently | Mac, PC | free, MIT | saved |
+
+## Home & Mac
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [AURA Switcher](https://github.com/klbk/aura-switcher-app) | Fixes text typed in the wrong keyboard layout<br>_Any such app sees every keystroke_ | Mac, PC | free, GPL-3.0 | tried |
+
+## Fitness
+
+| Tool | What it does | Runs on | Cost, licence | Stage |
+|---|---|---|---|---|
+| [TalktoFit 3D Exercises](https://github.com/cihataykas/talktofit-3d-exercises) | Shows 680 exercises as turning 3D figures with good form and common mistakes, to build into a page or an app | browser, phone | free, MIT | tried |
+
+Nothing yet in: Other.
+
+Stages: **tried**, **saved** (not tried yet), **rejected** (with the reason).
+Links last checked: 2026-12-28.

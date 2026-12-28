@@ -1,0 +1,16 @@
+{
+  "name": "Magic UI",
+  "link": "https://github.com/magicuidesign/magicui",
+  "area": "Design & diagrams",
+  "job": "Gives 150+ animated components and effects for landing pages",
+  "kind": "library",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28",
+  "note": "React and Tailwind; demos at magicui.design"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "SolidCraft",
+  "link": "https://github.com/tangency-labs/solidcraft",
+  "area": "3D & mechanics",
+  "job": "Models exact 3D parts such as enclosures and mounts, by hand or by an AI through MCP",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC",
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "Apache-2.0",
+  "stage": "saved",
+  "why": "Parametric CAD that an agent can drive",
+  "saved": "2026-12-28",
+  "note": "Its geometry kernel is called solidcore; guide: flaviocopes.com/solidcraft"
+}

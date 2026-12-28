@@ -1,0 +1,15 @@
+{
+  "name": "Navbar Gallery",
+  "link": "https://www.navbar.gallery",
+  "area": "Design & diagrams",
+  "job": "Shows 600+ navigation bars of real websites, on desktop and phone",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "for viewing only",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28"
+}

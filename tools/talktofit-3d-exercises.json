@@ -1,0 +1,16 @@
+{
+  "name": "TalktoFit 3D Exercises",
+  "link": "https://github.com/cihataykas/talktofit-3d-exercises",
+  "area": "Fitness",
+  "job": "Shows 680 exercises as turning 3D figures with good form and common mistakes, to build into a page or an app",
+  "kind": "library",
+  "runs_on": [
+    "browser",
+    "phone"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "tried",
+  "why": "3D figures for workout pages",
+  "saved": "2026-12-28"
+}

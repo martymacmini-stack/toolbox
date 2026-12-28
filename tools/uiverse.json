@@ -1,0 +1,16 @@
+{
+  "name": "Uiverse",
+  "link": "https://uiverse.io",
+  "area": "Design & diagrams",
+  "job": "Gives ready buttons, toggles, loaders and cards in plain HTML and CSS",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Small parts that work without React",
+  "saved": "2026-12-28",
+  "note": "Source: github.com/uiverse-io/galaxy"
+}

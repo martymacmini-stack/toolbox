@@ -1,0 +1,15 @@
+{
+  "name": "Scrolltide",
+  "link": "https://www.scrolltide.co",
+  "area": "Design & diagrams",
+  "job": "Gives animated React components, page sections and templates as prompts to paste into an AI",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "some free, full library by subscription",
+  "licence": "closed source",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28"
+}

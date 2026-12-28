@@ -1,0 +1,15 @@
+{
+  "name": "CTA Gallery",
+  "link": "https://www.cta.gallery",
+  "area": "Design & diagrams",
+  "job": "Shows call-to-action blocks of real websites",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free to browse",
+  "licence": "for viewing only",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28"
+}

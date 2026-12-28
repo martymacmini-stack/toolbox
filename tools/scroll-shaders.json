@@ -1,0 +1,15 @@
+{
+  "name": "Scroll Shaders",
+  "link": "https://scrollshaders.com",
+  "area": "Design & diagrams",
+  "job": "Gives looping animated backgrounds (mesh, grain, glass, liquid metal) as code or video",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "previews free, code paid",
+  "licence": "own licence",
+  "stage": "saved",
+  "why": "Backgrounds other than the usual purple gradient",
+  "saved": "2026-12-28"
+}

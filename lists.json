@@ -1,0 +1,6 @@
+{
+  "areas": ["3D & mechanics", "Electronics", "Design & diagrams", "AI & agents", "Home & Mac", "Fitness", "Other"],
+  "kinds": ["app", "library", "agent skill", "website", "dataset", "hardware design"],
+  "runs_on": ["Mac", "PC", "phone", "browser", "own hardware"],
+  "stages": ["tried", "saved", "rejected"]
+}

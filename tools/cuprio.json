@@ -1,0 +1,18 @@
+{
+  "name": "Cuprio",
+  "link": "https://cuprio.dev",
+  "area": "Electronics",
+  "job": "Turns a description into a circuit board: schematic, parts in stock, routing, checks and factory files",
+  "kind": "website",
+  "runs_on": [
+    "browser",
+    "Mac",
+    "PC"
+  ],
+  "cost": "first board free, then paid",
+  "licence": "closed source",
+  "stage": "saved",
+  "why": "Circuit boards without a PCB program",
+  "saved": "2026-12-28",
+  "note": "Claude can drive it through its MCP server; designs are stored on their servers"
+}

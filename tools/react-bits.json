@@ -1,0 +1,16 @@
+{
+  "name": "React Bits",
+  "link": "https://github.com/DavidHDev/react-bits",
+  "area": "Design & diagrams",
+  "job": "Gives animated text, backgrounds and interactive cards for React",
+  "kind": "library",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "MIT + Commons Clause",
+  "stage": "saved",
+  "why": "Ideas before a new layout or restyle",
+  "saved": "2026-12-28",
+  "note": "React; demos at reactbits.dev"
+}

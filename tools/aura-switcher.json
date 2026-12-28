@@ -1,0 +1,17 @@
+{
+  "name": "AURA Switcher",
+  "link": "https://github.com/klbk/aura-switcher-app",
+  "area": "Home & Mac",
+  "job": "Fixes text typed in the wrong keyboard layout",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "GPL-3.0",
+  "stage": "tried",
+  "why": "Open-source alternative to closed layout switchers",
+  "saved": "2026-12-28",
+  "note": "Any such app sees every keystroke"
+}

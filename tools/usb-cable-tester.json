@@ -1,0 +1,16 @@
+{
+  "name": "USB Cable Tester",
+  "link": "https://alvarop.com/2023/07/usb-cable-tester/",
+  "area": "Electronics",
+  "job": "A small board that shows which lines of a USB cable are connected, and finds charge-only cables",
+  "kind": "hardware design",
+  "runs_on": [
+    "own hardware"
+  ],
+  "cost": "cost of making the board",
+  "licence": "open hardware, licence not stated",
+  "stage": "saved",
+  "why": "Sorting out unknown cables",
+  "saved": "2026-12-28",
+  "note": "Files: github.com/alvarop/usb_c_cable_tester; some known issues remain in v2.1"
+}

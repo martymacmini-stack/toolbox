@@ -1,0 +1,17 @@
+{
+  "name": "Diagram Design",
+  "link": "https://github.com/cathrynlavery/diagram-design",
+  "area": "Design & diagrams",
+  "job": "Lets an AI agent draw clean diagrams (54 types) as one HTML and SVG file, in your own colours",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Better-looking diagrams from an agent",
+  "saved": "2026-12-28",
+  "note": "Read its code and PRIVACY.md before installing"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Joint Maker",
+  "link": "https://github.com/RawMechatronicsOrg/generative-design-lab/tree/main/joint-maker",
+  "area": "3D & mechanics",
+  "job": "Designs a strong 3D-printed joint between two beams, and picks how to lay it on the printer so that the layers hold",
+  "kind": "app",
+  "runs_on": [
+    "browser",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Printed joints without hand modelling",
+  "saved": "2026-12-28",
+  "note": "Browser version: rawmechatronics.com/tools/joint-maker; the desktop version was made on Windows"
+}
