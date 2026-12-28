@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 24 so far.
+Tools worth remembering, sorted by the job they do. 25 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -37,6 +37,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [Navbar Gallery](https://www.navbar.gallery) | Shows 600+ navigation bars of real websites, on desktop and phone | browser | free, for viewing only | saved |
 | [React Bits](https://github.com/DavidHDev/react-bits) | Gives animated text, backgrounds and interactive cards for React<br>_React; demos at reactbits.dev_ | browser | free, MIT + Commons Clause | saved |
 | [Refero Styles](https://styles.refero.design) | Turns the look of real websites into DESIGN.md files that an AI can follow | browser | free to browse, not stated | saved |
+| [Remotion Skills](https://github.com/remotion-dev/skills) | Teaches a coding agent to make and render videos with Remotion: titles, captions, maps<br>_Remotion is not open source in the usual sense: read its licence before company use_ | Mac, PC | free for individuals and companies of up to 3 people, else paid, Remotion License; the skills repo states none | saved |
 | [Scroll Shaders](https://scrollshaders.com) | Gives looping animated backgrounds (mesh, grain, glass, liquid metal) as code or video | browser | previews free, code paid, own licence | saved |
 | [Scrolltide](https://www.scrolltide.co) | Gives animated React components, page sections and templates as prompts to paste into an AI | browser | some free, full library by subscription, closed source | saved |
 | [Uiverse](https://uiverse.io) | Gives ready buttons, toggles, loaders and cards in plain HTML and CSS<br>_Source: github.com/uiverse-io/galaxy_ | browser | free, MIT | saved |

@@ -1,0 +1,17 @@
+{
+  "name": "Remotion Skills",
+  "link": "https://github.com/remotion-dev/skills",
+  "area": "Design & diagrams",
+  "job": "Teaches a coding agent to make and render videos with Remotion: titles, captions, maps",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free for individuals and companies of up to 3 people, else paid",
+  "licence": "Remotion License; the skills repo states none",
+  "stage": "saved",
+  "why": "Promo clips, captions and animated maps made by an agent",
+  "saved": "2026-12-29",
+  "note": "Remotion is not open source in the usual sense: read its licence before company use"
+}
