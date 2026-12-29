@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 27 so far.
+Tools worth remembering, sorted by the job they do. 28 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -48,6 +48,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 
 | Tool | What it does | Runs on | Cost, licence | Stage |
 |---|---|---|---|---|
+| [Context Mode](https://github.com/mksglu/context-mode) | Keeps large tool outputs out of a coding agent's context: stores them locally and returns only the part asked for<br>_Code of 2.2.25 read in part, not run: no telemetry found. Its sandbox is NOT a security sandbox (code runs with the user's full rights), and it keeps prompts and tool results in ~/.context-mode: not for private data_ | Mac, PC | free, Elastic-2.0 | saved |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Leads a coding agent through a security audit in phases, with each finding checked independently | Mac, PC | free, MIT | saved |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans an AI agent skill for malicious code, prompt injection and data leaks, and gives it a 0-100 risk score<br>_Needs Python 3.12 or 3.13. Run with --no-llm to keep file contents from going to a model; dependency names still go to OSV.dev_ | Mac, PC | free, Apache-2.0 | saved |
 

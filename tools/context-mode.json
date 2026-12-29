@@ -1,0 +1,17 @@
+{
+  "name": "Context Mode",
+  "link": "https://github.com/mksglu/context-mode",
+  "area": "AI & agents",
+  "job": "Keeps large tool outputs out of a coding agent's context: stores them locally and returns only the part asked for",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "Elastic-2.0",
+  "stage": "saved",
+  "why": "Long agent sessions with large outputs; the idea also works without the plugin: write output to a file, read only the part needed",
+  "saved": "2026-12-30",
+  "note": "Code of 2.2.25 read in part, not run: no telemetry found. Its sandbox is NOT a security sandbox (code runs with the user's full rights), and it keeps prompts and tool results in ~/.context-mode: not for private data"
+}
