@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 26 so far.
+Tools worth remembering, sorted by the job they do. 27 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -11,6 +11,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | Tool | What it does | Runs on | Cost, licence | Stage |
 |---|---|---|---|---|
 | [Joint Maker](https://github.com/RawMechatronicsOrg/generative-design-lab/tree/main/joint-maker) | Designs a strong 3D-printed joint between two beams, and picks how to lay it on the printer so that the layers hold<br>_Browser version: rawmechatronics.com/tools/joint-maker; the desktop version was made on Windows_ | browser, PC | free, MIT | saved |
+| [Non-Planar OrcaSlicer Plugin](https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin) | Slice non-planar layers (curved tops, tilted layers, conical, conformal, overhangs) in stock OrcaSlicer 2.5+ as a single-file plugin | Mac, PC | free, AGPL-3.0 | saved |
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | Models exact 3D parts such as enclosures and mounts, by hand or by an AI through MCP<br>_Its geometry kernel is called solidcore; guide: flaviocopes.com/solidcraft_ | Mac, PC, browser | free, Apache-2.0 | saved |
 
 ## Electronics

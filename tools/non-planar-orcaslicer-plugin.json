@@ -1,0 +1,16 @@
+{
+  "name": "Non-Planar OrcaSlicer Plugin",
+  "link": "https://github.com/AnteDfff5/Non-Planar-OrcaSlicer-Plugin",
+  "area": "3D & mechanics",
+  "job": "Slice non-planar layers (curved tops, tilted layers, conical, conformal, overhangs) in stock OrcaSlicer 2.5+ as a single-file plugin",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "AGPL-3.0",
+  "stage": "saved",
+  "why": "Plugin for OrcaSlicer, installable from its plugin hub or as one file; includes an A1 guide and test models; experimental, check G-code in a viewer",
+  "saved": "2026-12-29"
+}
