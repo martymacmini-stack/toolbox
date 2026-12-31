@@ -1,0 +1,16 @@
+{
+  "name": "Concepts to borrow when writing AI skills",
+  "link": "https://kevcltsai.github.io/vam-shared-maps/maps/ai_efficient_prompts.html",
+  "area": "AI & agents",
+  "job": "Interactive map of 116 known concepts (premortem, blast radius, definition of done...) sorted by the mistake an AI makes, each with an instruction to paste",
+  "kind": "website",
+  "runs_on": [
+    "browser"
+  ],
+  "cost": "free",
+  "licence": "viewer AGPL-3.0; map text: none stated",
+  "stage": "saved",
+  "why": "Find a repeated mistake, pick one concept against it, write its name plus one concrete action into the instructions. For a plan that seems off: a few review rounds, each against a few random concepts, then a wrap-up",
+  "saved": "2026-12-31",
+  "note": "English, Traditional and Simplified Chinese. The text is drawn by JavaScript: an AI reads it from the raw HTML in github.com/kevcltsai/vam-shared-maps (JSON block vam-map, file over 1 MB)"
+}
