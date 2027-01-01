@@ -1,0 +1,17 @@
+{
+  "name": "Taste Skill",
+  "link": "https://github.com/Leonxlnx/taste-skill",
+  "area": "Design & diagrams",
+  "job": "Gives an AI agent an art direction for a new site and checks the result in a browser at several screen sizes",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "New public pages and portfolios; less use for a dashboard that already has its look",
+  "saved": "2027-01-01",
+  "note": "Needs Node 22 and Chrome or Edge. The full version adds a hook at the end of each agent turn, the compact ZIP has none. Tools centre on Latin text: check Cyrillic fonts. Read in part, not run"
+}

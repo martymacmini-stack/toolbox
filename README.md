@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 32 so far.
+Tools worth remembering, sorted by the job they do. 33 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -45,6 +45,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [Remotion Skills](https://github.com/remotion-dev/skills) | Teaches a coding agent to make and render videos with Remotion: titles, captions, maps<br>_Remotion is not open source in the usual sense: read its licence before company use_ | Mac, PC | free for individuals and companies of up to 3 people, else paid, Remotion License; the skills repo states none | saved |
 | [Scroll Shaders](https://scrollshaders.com) | Gives looping animated backgrounds (mesh, grain, glass, liquid metal) as code or video | browser | previews free, code paid, own licence | saved |
 | [Scrolltide](https://www.scrolltide.co) | Gives animated React components, page sections and templates as prompts to paste into an AI | browser | some free, full library by subscription, closed source | saved |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Gives an AI agent an art direction for a new site and checks the result in a browser at several screen sizes<br>_Needs Node 22 and Chrome or Edge. The full version adds a hook at the end of each agent turn, the compact ZIP has none. Tools centre on Latin text: check Cyrillic fonts. Read in part, not run_ | Mac, PC | free, MIT | saved |
 | [Uiverse](https://uiverse.io) | Gives ready buttons, toggles, loaders and cards in plain HTML and CSS<br>_Source: github.com/uiverse-io/galaxy_ | browser | free, MIT | saved |
 
 ## AI & agents
