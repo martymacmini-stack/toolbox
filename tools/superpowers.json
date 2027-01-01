@@ -1,0 +1,17 @@
+{
+  "name": "Superpowers",
+  "link": "https://github.com/obra/superpowers",
+  "area": "AI & agents",
+  "job": "Leads a coding agent through a whole project: questions, written design, plan, tests first, review after each task",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "A new, larger project built from nothing; too heavy for small changes",
+  "saved": "2027-01-02",
+  "note": "Starts by itself in every session and makes its steps mandatory; the thorough mode uses many subagents. A logo on its optional visual page reports the version (off: SUPERPOWERS_DISABLE_TELEMETRY=1). Read in part, not run"
+}

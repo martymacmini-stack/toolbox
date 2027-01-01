@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 34 so far.
+Tools worth remembering, sorted by the job they do. 35 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -57,6 +57,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [Matt Pocock's skills](https://github.com/mattpocock/skills) | 39 small separate skills for coding with an AI agent: it questions the plan, finds hard bugs step by step, writes tests first, hands work over<br>_Each skill can be copied alone; some expect an issue tracker. Read in part, not run_ | Mac, PC | free, MIT | saved |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Leads a coding agent through a security audit in phases, with each finding checked independently | Mac, PC | free, MIT | saved |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans an AI agent skill for malicious code, prompt injection and data leaks, and gives it a 0-100 risk score<br>_Needs Python 3.12 or 3.13. Run with --no-llm to keep file contents from going to a model; dependency names still go to OSV.dev_ | Mac, PC | free, Apache-2.0 | saved |
+| [Superpowers](https://github.com/obra/superpowers) | Leads a coding agent through a whole project: questions, written design, plan, tests first, review after each task<br>_Starts by itself in every session and makes its steps mandatory; the thorough mode uses many subagents. A logo on its optional visual page reports the version (off: SUPERPOWERS_DISABLE_TELEMETRY=1). Read in part, not run_ | Mac, PC | free, MIT | saved |
 
 ## Home & Mac
 
