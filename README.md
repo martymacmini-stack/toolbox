@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 36 so far.
+Tools worth remembering, sorted by the job they do. 37 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -52,6 +52,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 
 | Tool | What it does | Runs on | Cost, licence | Stage |
 |---|---|---|---|---|
+| [Addy Osmani's skills](https://github.com/addyosmani/agent-skills) | 26 skills and checklists for the whole life of software, from specification to monitoring, launch and removing old systems<br>_Some parts are for web pages and JavaScript. Includes optional hooks. Read in part, not run_ | Mac, PC | free, MIT | saved |
 | [Concepts to borrow when writing AI skills](https://kevcltsai.github.io/vam-shared-maps/maps/ai_efficient_prompts.html) | Interactive map of 116 known concepts (premortem, blast radius, definition of done...) sorted by the mistake an AI makes, each with an instruction to paste<br>_English, Traditional and Simplified Chinese. The text is drawn by JavaScript: an AI reads it from the raw HTML in github.com/kevcltsai/vam-shared-maps (JSON block vam-map, file over 1 MB)_ | browser | free, viewer AGPL-3.0; map text: none stated | saved |
 | [Context Mode](https://github.com/mksglu/context-mode) | Keeps large tool outputs out of a coding agent's context: stores them locally and returns only the part asked for<br>_Code of 2.2.25 read in part, not run: no telemetry found. Its sandbox is NOT a security sandbox (code runs with the user's full rights), and it keeps prompts and tool results in ~/.context-mode: not for private data_ | Mac, PC | free, Elastic-2.0 | saved |
 | [Matt Pocock's skills](https://github.com/mattpocock/skills) | 39 small separate skills for coding with an AI agent: it questions the plan, finds hard bugs step by step, writes tests first, hands work over<br>_Each skill can be copied alone; some expect an issue tracker. Read in part, not run_ | Mac, PC | free, MIT | saved |

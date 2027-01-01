@@ -1,0 +1,17 @@
+{
+  "name": "Addy Osmani's skills",
+  "link": "https://github.com/addyosmani/agent-skills",
+  "area": "AI & agents",
+  "job": "26 skills and checklists for the whole life of software, from specification to monitoring, launch and removing old systems",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Running systems, not only writing code: monitoring, staged launch with a way back, migration, doubting risky decisions",
+  "saved": "2027-01-02",
+  "note": "Some parts are for web pages and JavaScript. Includes optional hooks. Read in part, not run"
+}
