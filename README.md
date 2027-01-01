@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 30 so far.
+Tools worth remembering, sorted by the job they do. 31 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -31,6 +31,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [CTA Gallery](https://www.cta.gallery) | Shows call-to-action blocks of real websites | browser | free to browse, for viewing only | saved |
 | [Designeer](https://designeer.xyz) | Collects design references, resources, tools and portfolios in one directory | browser | free to browse, not stated | saved |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Lets an AI agent draw clean diagrams (54 types) as one HTML and SVG file, in your own colours<br>_Read its code and PRIVACY.md before installing_ | Mac, PC | free, MIT | saved |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | Gives an AI agent exact rules for motion, press states, gestures and small interface details, including when not to animate<br>_A set of 17 skills; plain CSS comes first, a motion library only when needed. Read in part, not run_ | Mac, PC | free, MIT | saved |
 | [Footer](https://www.footer.design) | Shows footers of real websites | browser | free to browse, for viewing only | saved |
 | [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Makes an AI agent plan colours, type and layout for the subject first and avoid the usual AI-made look<br>_Text only, no scripts. Read, not run_ | Mac, PC | free, Apache-2.0 | saved |
 | [Juice-1](https://tryjuice.ai) | Turns a short text brief into a finished web page or app screen, pictures included<br>_Has an API and MCP; no data policy was found, so made-up content only_ | browser | prepaid credits, closed source | saved |

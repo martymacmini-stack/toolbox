@@ -1,0 +1,17 @@
+{
+  "name": "Emil Kowalski skills",
+  "link": "https://github.com/emilkowalski/skills",
+  "area": "Design & diagrams",
+  "job": "Gives an AI agent exact rules for motion, press states, gestures and small interface details, including when not to animate",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Polishing an interface that exists: swipes, sheets, buttons, animation review",
+  "saved": "2027-01-01",
+  "note": "A set of 17 skills; plain CSS comes first, a motion library only when needed. Read in part, not run"
+}
