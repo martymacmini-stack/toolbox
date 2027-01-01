@@ -1,0 +1,17 @@
+{
+  "name": "Frontend Design",
+  "link": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "area": "Design & diagrams",
+  "job": "Makes an AI agent plan colours, type and layout for the subject first and avoid the usual AI-made look",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "Apache-2.0",
+  "stage": "saved",
+  "why": "A new page from scratch; one short text file, easy to read and adapt",
+  "saved": "2027-01-01",
+  "note": "Text only, no scripts. Read, not run"
+}
