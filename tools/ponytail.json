@@ -1,0 +1,17 @@
+{
+  "name": "Ponytail",
+  "link": "https://github.com/DietrichGebert/ponytail",
+  "area": "AI & agents",
+  "job": "Makes a coding agent write the least code that fully solves the task, without cutting checks, error handling or security",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Against bloated code; its review also looks at code outside the change",
+  "saved": "2027-01-02",
+  "note": "The idea is one short text (SKILL.md) that can be used without the plugin; the plugin adds hooks and a status band. Its numbers (half the code) are its author's own tests. Read in part, not run"
+}
