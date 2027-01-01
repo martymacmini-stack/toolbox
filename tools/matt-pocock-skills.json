@@ -1,0 +1,17 @@
+{
+  "name": "Matt Pocock's skills",
+  "link": "https://github.com/mattpocock/skills",
+  "area": "AI & agents",
+  "job": "39 small separate skills for coding with an AI agent: it questions the plan, finds hard bugs step by step, writes tests first, hands work over",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Take single skills: grill-me before building, diagnosing-bugs for hard faults, handoff between sessions",
+  "saved": "2027-01-02",
+  "note": "Each skill can be copied alone; some expect an issue tracker. Read in part, not run"
+}
