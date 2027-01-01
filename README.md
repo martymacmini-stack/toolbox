@@ -1,6 +1,6 @@
 # Toolbox
 
-Tools worth remembering, sorted by the job they do. 31 so far.
+Tools worth remembering, sorted by the job they do. 32 so far.
 
 Asking an AI for help? Give it this link and say **check my tools first**; it finds its instructions in [CLAUDE.md](CLAUDE.md).
 
@@ -34,6 +34,7 @@ _This page is generated from [`tools/`](tools): edit a file there, not this page
 | [Emil Kowalski skills](https://github.com/emilkowalski/skills) | Gives an AI agent exact rules for motion, press states, gestures and small interface details, including when not to animate<br>_A set of 17 skills; plain CSS comes first, a motion library only when needed. Read in part, not run_ | Mac, PC | free, MIT | saved |
 | [Footer](https://www.footer.design) | Shows footers of real websites | browser | free to browse, for viewing only | saved |
 | [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | Makes an AI agent plan colours, type and layout for the subject first and avoid the usual AI-made look<br>_Text only, no scripts. Read, not run_ | Mac, PC | free, Apache-2.0 | saved |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Critiques, audits and polishes an existing interface with named commands and a detector of 63 typical AI design faults<br>_Downloads its own program; the optional hook runs after every edit without asking. Checks for updates online; anonymous usage data only after a yes (off: DO_NOT_TRACK=1). Read in part, not run_ | Mac, PC | free, Apache-2.0 | saved |
 | [Juice-1](https://tryjuice.ai) | Turns a short text brief into a finished web page or app screen, pictures included<br>_Has an API and MCP; no data policy was found, so made-up content only_ | browser | prepaid credits, closed source | saved |
 | [Konva](https://github.com/konvajs/konva) | Draws shapes on a web page that can be dragged, resized, clicked and exported | browser | free, MIT | saved |
 | [Magic UI](https://github.com/magicuidesign/magicui) | Gives 150+ animated components and effects for landing pages<br>_React and Tailwind; demos at magicui.design_ | browser | free, MIT | saved |

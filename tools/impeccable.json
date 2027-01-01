@@ -1,0 +1,17 @@
+{
+  "name": "Impeccable",
+  "link": "https://github.com/pbakaus/impeccable",
+  "area": "Design & diagrams",
+  "job": "Critiques, audits and polishes an existing interface with named commands and a detector of 63 typical AI design faults",
+  "kind": "agent skill",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free",
+  "licence": "Apache-2.0",
+  "stage": "saved",
+  "why": "A second opinion on a finished page: critique and audit first",
+  "saved": "2027-01-01",
+  "note": "Downloads its own program; the optional hook runs after every edit without asking. Checks for updates online; anonymous usage data only after a yes (off: DO_NOT_TRACK=1). Read in part, not run"
+}
