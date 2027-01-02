@@ -1,0 +1,17 @@
+{
+  "name": "REA",
+  "link": "https://github.com/morluto/rea",
+  "area": "AI & agents",
+  "job": "Lets an AI agent take apart a finished program, Android app, website or firmware and explain how it works, with evidence",
+  "kind": "app",
+  "runs_on": [
+    "Mac",
+    "PC"
+  ],
+  "cost": "free, some analysis engines paid",
+  "licence": "MIT",
+  "stage": "saved",
+  "why": "Understanding an app or device that has no documentation",
+  "saved": "2027-01-02",
+  "note": "Needs Node.js, and for native programs Ghidra (free), Hopper or IDA. Reads recorded network, USB and Bluetooth traffic only on Linux. Only for software you may examine. Documentation read in part, not run"
+}
